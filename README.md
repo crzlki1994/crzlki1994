@@ -26,7 +26,7 @@
 
 - 个人网站：https://chiruizhen.com/
 - GitHub：https://github.com/crzlki1994
-- 知乎：发布长文后补上回答链接
+- 知乎长文:https://zhuanlan.zhihu.com/p/2120135655967807483（E3-ZH，2026.12.26）
 - 公众号：发布推文后补上文章链接
 
 ## English
