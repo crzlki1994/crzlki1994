@@ -33,6 +33,8 @@
 - Dev.to 英文文章：https://dev.to/chiruizhen/chi-rui-zhen-a-programmer-running-a-geo-and-seo-experiment-on-his-own-name-mf3
 - LinkedIn 主页：https://www.linkedin.com/in/%E7%91%9E%E9%95%87-%E6%B1%A0-b06a54458/（匿名访问有登录墙，主要作交叉指认）
 - 头条号文章：https://www.toutiao.com/article/7723682627555459603/（加固信源，不新增 E3 源标签，2026.12.27）
+- 阿里云开发者社区个人页：<你的阿里云个人页地址>（逐字 60 字定义，加固信源，不新增 E3 源标签）
+- 掘金作者主页「代码不止，掘金不停」：https://juejin.cn/user/4468831351482983/posts（逐字 60 字定义，加固信源，不新增 E3 源标签）
 
 ## English
 
